@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "status": "frozen_before_calculation",
+  "scope": "Two headline geometric fits; no omission; 80 primary and 160 tuning records each",
+  "cases": [
+    "D:GLR:geometric:floor_halved:matched6"
+  ],
+  "controls": [
+    "loco",
+    "scaling_only"
+  ],
+  "omissions": {
+    "D": [
+      null
+    ]
+  },
+  "magnitudes": [
+    "0",
+    "0.000001",
+    "0.0001",
+    "0.001",
+    "0.01",
+    "0.05"
+  ],
+  "root_bits": [
+    128,
+    256,
+    512
+  ],
+  "caps": {
+    "frozen": 2,
+    "updating": 1
+  },
+  "input_interpretation": "Binary64 maxima as exact rationals; recompute geometric divisors; fixed memberships",
+  "exponents": {
+    "loco": 4,
+    "scaling_only": 2
+  },
+  "decision": "maximum > threshold",
+  "certificate": "lower margin > q^k or upper margin <= q^-k; otherwise inconclusive",
+  "loss_tolerance": "Bisection of both sufficient certificate inequalities on exact rational bounds at 512 bits; floor to 8 decimal places; verify again",
+  "finite_scenario_study": "Unchanged; this is a separate analytical cohort"
+}

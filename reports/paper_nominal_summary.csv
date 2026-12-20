@@ -1,0 +1,7 @@
+point,panel,caps,fit_streams,evaluation_streams,overlap,L_frozen,L_updating,S_frozen,S_updating
+D:GLR:pooled:original_caps:matched6,D,"{""frozen"": 4, ""updating"": 2}",160,160,0,1,2,1,2
+D:GLR:pooled:floor_halved:matched6,D,"{""frozen"": 2, ""updating"": 1}",160,160,0,1,1,1,1
+D:GLR:pooled:zero:matched6,D,"{""frozen"": 0, ""updating"": 0}",160,160,0,0,0,0,0
+E:GLR:pooled:original_caps:matched6,E,"{""frozen"": 4, ""updating"": 1}",160,160,0,4,1,4,1
+E:GLR:pooled:floor_halved:matched6,E,"{""frozen"": 2, ""updating"": 0}",160,160,0,1,0,0,0
+E:GLR:pooled:zero:matched6,E,"{""frozen"": 0, ""updating"": 0}",160,160,0,0,0,0,0

@@ -1,0 +1,5 @@
+point,window,frozen_cap,updating_cap,required,detected,retained,gained,lost,lost_ids,frozen_alarms,updating_alarms
+D:GLR:geometric:floor_halved:matched6,80,2,1,53,62,52,10,1,D:GLR:seed_717_rep_2_gradual_updating_down,2,1
+D:GLR:geometric:floor_halved:matched6,80,5,2,53,66,53,13,0,,5,2
+D:GLR:geometric:floor_halved:matched6,80,4,2,53,64,52,12,1,D:GLR:seed_717_rep_2_gradual_updating_down,4,2
+D:GLR:geometric:floor_halved:matched6,80,5,1,53,63,52,11,1,D:GLR:seed_717_rep_2_gradual_updating_down,4,1

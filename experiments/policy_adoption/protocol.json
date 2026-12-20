@@ -1,0 +1,136 @@
+{
+  "populations": {
+    "Hopper": [
+      700,
+      701,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      708,
+      709,
+      710,
+      711,
+      712,
+      713,
+      714,
+      715,
+      716,
+      717,
+      718,
+      719
+    ],
+    "Walker2d": [
+      800,
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807,
+      808,
+      809,
+      810,
+      811,
+      812,
+      813,
+      814,
+      815,
+      816,
+      817,
+      818,
+      819
+    ]
+  },
+  "roles": {
+    "scale": [
+      0,
+      1
+    ],
+    "tune": [
+      2,
+      3
+    ],
+    "nominal_test": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "new_incident_test": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "known_decide": [
+      0,
+      1
+    ],
+    "known_test": [
+      2,
+      3
+    ]
+  },
+  "primary": "gradual_updating_down",
+  "secondary": [
+    "gradual_frozen_down",
+    "abrupt_updating_down",
+    "abrupt_frozen_down"
+  ],
+  "deadlines": [
+    20,
+    80
+  ],
+  "miss": 81,
+  "allowance_percent": [
+    5,
+    0
+  ],
+  "rules": [
+    "keep",
+    "replace",
+    "incident",
+    "nominal",
+    "either"
+  ],
+  "shape": [
+    "one",
+    "arithmetic mean of four local maxima"
+  ],
+  "fit": "maximum over modes of descending order statistic floor(n*percent/100)+1",
+  "comparison": "strict greater than, binary64 archive values treated as exact rationals",
+  "incident": "Adopt iff any incumbent hit by 80, no loss by 20 or 80, and at least one gain by 80.",
+  "nominal": "Adopt iff neither mode increases its nominal alarm count on donor runs 2-3 scored leaving each policy out; same policy-block cross-fit comparator in known-policy study.",
+  "known": "One all-policy fit per environment. Decision incidents 0-1 scored by that fit; paired changed runs 2-3 held out.",
+  "frontier": "Vary challenger shared level on fitted donor nominal records and primary decision-library prefixes; use final fitted incumbent for old hits on these records. Show exact breakpoints and all positive open intervals at both deadlines. Diagnostic only.",
+  "deletion": "Delete each policy and repeat both analyses and both allowances from remaining library. Retain primary decision for secondary tests.",
+  "summary_columns": [
+    "study",
+    "environment",
+    "percent",
+    "decision_count",
+    "adoptions",
+    "condition",
+    "rule",
+    "deadline",
+    "old",
+    "retained",
+    "lost",
+    "gained",
+    "old_misses",
+    "detected",
+    "n",
+    "policies_lost",
+    "policies_gained",
+    "frozen_alarms",
+    "updating_alarms",
+    "restricted_mean",
+    "joint_delay",
+    "joint_n"
+  ],
+  "scope": "Retrospective; no independent donor-library sampling."
+}

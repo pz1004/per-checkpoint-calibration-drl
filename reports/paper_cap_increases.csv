@@ -1,0 +1,16 @@
+point,window,required,lost_ids,constraints,total_cap,total_minimum,total_increase,frozen_cap,frozen_minimum,frozen_increase,updating_cap,updating_minimum,updating_increase
+D:GLR:arithmetic:additional_0,80,55,D:GLR:seed_705_rep_1_gradual_updating_down,total,0,1,1,,,,,,
+D:GLR:geometric:additional_1,80,52,D:GLR:seed_717_rep_2_gradual_updating_down,total,1,2,1,,,,,,
+D:GLR:geometric:additional_2,80,63,D:GLR:seed_717_rep_1_gradual_updating_down,total,2,4,2,,,,,,
+D:GLR:geometric:additional_3,80,66,D:GLR:seed_717_rep_1_gradual_updating_down,total,3,4,1,,,,,,
+D:GLR:geometric:additional_5,80,70,D:GLR:seed_717_rep_0_gradual_updating_down,total,5,9,4,,,,,,
+D:GLR:geometric:additional_8,80,74,D:GLR:seed_717_rep_0_gradual_updating_down D:GLR:seed_717_rep_3_gradual_updating_down,total,8,10,2,,,,,,
+D:GLR:geometric:original_caps:matched6,80,65,D:GLR:seed_717_rep_2_gradual_updating_down,per_mode,,,,4,5,1,2,2,0
+D:GLR:geometric:floor_halved:matched6,80,53,D:GLR:seed_717_rep_2_gradual_updating_down,per_mode,,,,2,5,3,1,2,1
+D:cut_search:arithmetic:original_caps:matched6,80,73,D:cut_search:seed_703_rep_2_gradual_updating_down,per_mode,,,,4,0,0,2,3,1
+D:cut_search:arithmetic:floor_halved:matched6,80,72,D:cut_search:seed_703_rep_2_gradual_updating_down,per_mode,,,,2,0,0,1,3,2
+D:cut_search:geometric:original_caps:matched6,80,75,D:cut_search:seed_703_rep_2_gradual_updating_down,per_mode,,,,4,0,0,2,3,1
+E:GLR:pooled:original_caps:matched6,80,7,E:GLR:seed_804_rep_3_gradual_updating_down,per_mode,,,,4,5,1,1,1,0
+E:GLR:pooled:floor_halved:matched6,80,2,E:GLR:seed_804_rep_1_gradual_updating_down E:GLR:seed_804_rep_2_gradual_updating_down,per_mode,,,,2,3,1,0,1,1
+D:cut_search:quantile90:original_caps:matched6,80,65,D:cut_search:seed_703_rep_0_gradual_updating_down,per_mode,,,,4,0,0,2,3,1
+D:GLR:quantile90:additional_0,80,48,D:GLR:seed_705_rep_3_gradual_updating_down,total,0,1,1,,,,,,
